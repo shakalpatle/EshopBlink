@@ -12,11 +12,11 @@ const productSchema = new mongoose.model(
     },
     category: {
       type: mongoose.Schema.ObjectId,
-      ref: "category",
+      ref: "Category",
     },
     sub_category: {
       type: mongoose.Schema.ObjectId,
-      ref: "subCategory",
+      ref: "SubCategory",
     },
     unit: {
       type: String,

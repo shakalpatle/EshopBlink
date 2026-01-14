@@ -12,11 +12,11 @@ const subCategorySchema = new mongoose.Schema(
         },
         category:{
             type:mongoose.Schema.ObjectId,
-            ref:"category"
+            ref:"Category"
         }
     },
     {timestamp:true}
 )
 
 
-export default subcategory = mongoose.model("subcategory",subCategorySchema)
+export default subcategory = mongoose.model("SubCategory",subCategorySchema)

@@ -42,15 +42,15 @@ const userSchema = new mongoose.Schema(
         },
         address_details:{
             type: mongoose.Schema.ObjectId,
-            ref:"address"
+            ref:"Address"
         },
         shopping_cart:{
             type: mongoose.Schema.ObjectId,
-            ref:"cart_product"
+            ref:"CartProduct"
         },
         orderHistory:{
             type: mongoose.Schema.ObjectId,
-            ref:"order"
+            ref:"Order"
         },
         forgot_password_otp:{
             type: String,
